@@ -37,3 +37,9 @@ The supplied XLSX files and source images contain real people's private data. Th
 No hardware functionality or recognition accuracy is claimed.
 
 [Contributor credits](CONTRIBUTORS.md)
+
+## Visual execution results
+
+![Smart Glasses prototype: recorded execution results](outputs/results.svg)
+
+Automated tests — not identity recognition accuracy. See [recorded metrics](outputs/recheck_results.json).
