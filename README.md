@@ -1,8 +1,8 @@
 # Profile Analyser Through Smart Glasses
 
-**Academic smart-glasses concept and tested software prototype. This repository replaces its earlier facial-expression-classification contents **at the repository owner's request**. The GitHub repository URL retains its old name; the project described here is the Smart Glasses Profile Analyser.
+Academic smart-glasses concept and tested software prototype.
 
-**Team:** S. Abhi Ram, K. Shiva Kiran, T. Abhilash; the earlier course-project version also credits P. Sai Preetham.
+
 
 ## Original project idea
 The proposed glasses mount a camera and small processor to capture a student's face, identify the student from an enrolled database, and show their profile using a near-eye display. The reports describe five original fields: hall-ticket ID, name, phone, photograph, and hobbies.
@@ -35,3 +35,5 @@ See [execution report](outputs/execution_report.json) and [project alignment](PR
 The supplied XLSX files and source images contain real people's private data. They are not redistributed. This demonstration should only be used on images obtained with informed consent. Avoid using biometric identity detection or public disclosure of student profiles without a legal basis, consent, access controls, and independent evaluation.
 
 No hardware functionality or recognition accuracy is claimed.
+
+[Contributor credits](CONTRIBUTORS.md)
