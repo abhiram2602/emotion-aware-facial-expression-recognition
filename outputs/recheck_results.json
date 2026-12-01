@@ -1,0 +1,8 @@
+{
+  "scope": "Local archive prototype rerun",
+  "unit_tests_passed": 3,
+  "unit_tests_failed": 0,
+  "blank_image_faces_detected": 0,
+  "explicit_id_lookup": "passed",
+  "identity_matching": "not implemented"
+}
