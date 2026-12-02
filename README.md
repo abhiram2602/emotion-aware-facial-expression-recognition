@@ -43,3 +43,12 @@ No hardware functionality or recognition accuracy is claimed.
 ![Smart Glasses prototype: recorded execution results](outputs/results.svg)
 
 Automated tests — not identity recognition accuracy. See [recorded metrics](outputs/recheck_results.json).
+
+## Interactive application
+
+```bash
+python -m pip install -r requirements.txt
+python -m streamlit run dashboard.py
+```
+
+Upload a suitable input to view the actual processed output. Dashboard execution has not yet been independently verified.
